@@ -14,6 +14,10 @@ screen for each one. Built as a take-home challenge with an emphasis on
 
 ---
 
+<img width="500" height="1087" alt="Simulator Screenshot - iPhone 17 Pro - 2026-06-16 at 14 55 49" src="https://github.com/user-attachments/assets/0e6efb73-c2a4-43f6-b989-8869e5db34c4" />
+<img width="500" height="1087" alt="Simulator Screenshot - iPhone 17 Pro - 2026-06-16 at 14 55 55" src="https://github.com/user-attachments/assets/d0f1330e-a820-46b4-8df1-c4ed15417904" />
+
+
 ## Features
 
 - **List screen** — every shop with its name, address, and a star rating, sorted by rating (highest first).
